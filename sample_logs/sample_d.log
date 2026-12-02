@@ -1,0 +1,14 @@
+# Multiple alert test - three users reach or exceed 3 failed login attempts
+
+2026-11-24 11:10:12 INFO User 'jsmith' logged in successfully
+2026-11-24 11:12:35 WARNING Failed login attempt for user 'admin'
+2026-11-24 11:15:08 WARNING Failed login attempt for user 'jsmith'
+2026-11-24 11:18:44 WARNING Failed login attempt for user 'guest'
+2026-11-24 11:21:17 WARNING Failed login attempt for user 'admin'
+2026-11-24 11:24:52 WARNING Failed login attempt for user 'jsmith'
+2026-11-24 11:27:30 WARNING Failed login attempt for user 'admin'
+2026-11-24 11:30:06 WARNING Failed login attempt for user 'guest'
+2026-11-24 11:33:41 WARNING Failed login attempt for user 'jsmith'
+2026-11-24 11:36:19 INFO User 'jdoe' logged in successfully
+2026-11-24 11:39:55 WARNING Failed login attempt for user 'admin'
+2026-11-24 11:42:23 WARNING Failed login attempt for user 'guest'

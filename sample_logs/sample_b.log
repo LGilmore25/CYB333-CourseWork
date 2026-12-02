@@ -1,0 +1,14 @@
+# Failed login attempts below the alert threshold of 3, no security alerts expected
+
+2026-11-24 09:10:12 INFO User 'jsmith' logged in successfully
+2026-11-24 09:12:35 WARNING Failed login attempt for user 'admin'
+2026-11-24 09:15:08 INFO User 'jdoe' logged in successfully
+2026-11-24 09:18:44 WARNING Failed login attempt for user 'jsmith'
+2026-11-24 09:21:17 WARNING Failed login attempt for user 'admin'
+2026-11-24 09:24:52 INFO User 'guest' logged in successfully
+2026-11-24 09:27:30 WARNING Failed login attempt for user 'jsmith'
+2026-11-24 09:30:06 INFO User 'admin' logged in successfully
+2026-11-24 09:33:41 WARNING Failed login attempt for user 'guest'
+2026-11-24 09:36:19 INFO User 'jdoe' logged in successfully
+2026-11-24 09:39:55 INFO User 'jsmith' logged in successfully
+2026-11-24 09:42:23 INFO User 'admin' logged in successfully

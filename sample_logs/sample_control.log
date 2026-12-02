@@ -1,0 +1,14 @@
+# Baseline activity - multiple users, varying failed login attempts, and one expected security alert
+
+2026-11-23 08:15:22 INFO User 'jsmith' logged in successfully
+2026-11-23 08:17:03 WARNING Failed login attempt for user 'admin'
+2026-11-23 08:17:15 WARNING Failed login attempt for user 'admin'
+2026-11-23 08:17:28 WARNING Failed login attempt for user 'admin'
+2026-11-23 08:20:11 INFO User 'jdoe' logged in successfully
+2026-11-23 08:22:45 WARNING Failed login attempt for user 'jsmith'
+2026-11-23 08:23:10 WARNING Failed login attempt for user 'jsmith'
+2026-11-23 08:25:33 INFO User 'admin' logged in successfully
+2026-11-23 09:01:12 WARNING Failed login attempt for user 'guest'
+2026-11-23 09:05:44 INFO User 'guest' logged in successfully
+2026-11-23 09:12:08 WARNING Failed login attempt for user 'admin'
+2026-11-23 09:12:30 WARNING Failed login attempt for user 'admin'
